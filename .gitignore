@@ -1,12 +1,22 @@
-# Directories to ignore
-bin/**
-bin/Debug/netstandard2.0/**
-obj/**
-obj/Debug/netstandard2.0/**
-output/**
+# Build artifacts
+[Bb]in/
+[Oo]bj/
+output/
 
-# Files to ignore
+# IDE
+.idea/
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Rider
+*.sln.iml
+
+# Claude / superpowers (local tooling, não versionar)
+.claude/
+docs/superpowers/
+
+# Misc
 *.dll
-*.pdbß
-obj/Debug/netstandard2.0/inter-sdk-csharp.AssemblyInfo.cs
-obj/Debug/netstandard2.0/inter-sdk-csharp.AssemblyInfoInputs.cache
+*.pdb
